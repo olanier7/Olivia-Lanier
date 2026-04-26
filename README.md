@@ -23,7 +23,7 @@ Simulated a real-time warehouse tracking system inspired by modern IoT logistics
 - Identified bottlenecks and delays
 - Built analytics-ready dataset
 
-👉 [View Project](https://github.com/YOUR_USERNAME/supply-chain-simulation)
+👉 [View Project][(https://github.com/YOUR_USERNAME/supply-chain-simulation)](https://github.com/olanier7/supply-chain-optimization)
 
 ## 🛠 Tools & Technologies
 - Python (pandas, numpy)
